@@ -1,5 +1,7 @@
 # Setting up the Window:
 
+yoshi reads a command file to set-up the Window and all the elements. This is the part of the command file for a Window.
+
     *.title = Welcome to Yoshi
     #*.look = no-border
     #*.look = Bordered
@@ -20,6 +22,15 @@ Note that there is a space on either side of the  "=" character.
 * Modal - Simiilar to Bordered and no-border put a normal window border is used.
 
 .bgcolor Changes background the color of the view from the normal grey.
+
+.x The initial horizontal location of the Window from the left edge of the screen in pixels.
+
+.y The initial virticle location of the Window from the top edge of the screen in pixels.
+
+
+
+
+
 
 
  
