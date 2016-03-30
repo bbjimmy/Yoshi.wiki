@@ -14,6 +14,8 @@ yoshi reads a command file to set-up the Window and all the elements. This is th
 Note that there is a space on either side of the  "=" character. 
 "*" indicates that this is a Window setting. The "#" is used to comment out , make yoshi ignore, the setting.
 
+![basic Window](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/Window.png)
+
 .title will change the Window title ( the default is "Yoshi").
 
 .look has  five modes, the default is "Titled" and there is no setting for this look as it is the default.
