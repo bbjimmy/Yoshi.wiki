@@ -33,7 +33,9 @@ the cancelbutton is always placed to the left of the default button.
     b.label = < < BACK <<
     b.tooltip = Go back to the previous Window.
 
-The button type adds a third button to the window. Only one extra button is added. The button is placed to the left of the default button ( or cancel button if one is shown. ) The button will return  button and status. IE "b=1" or "b=0" in this case. It is best to use short labels as the window will not resize to accomidate labels longerthan the window width. Othere elements can resize the width, but not buttons.
+The button type adds a third button to the window. Only one extra button is added. The button is placed to the left of the default button ( or cancel button if one is shown. ) The button will return  button and status. IE "b=1" or "b=0" in this case. The button type does **not** check manditory fields for data, and will return all the information entered.
+
+It is best to use short labels as the window will not resize to accomidate labels longerthan the window width. Othere elements can resize the width, but not buttons.
 
 ![A window with three buttons](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/buttons.png)
 
