@@ -23,7 +23,7 @@ Note that there is a space on either side of the  "=" character.
 * Floating - Simiilar to Titled, but the tab is smaller and the close button has less emphasis
 * Modal - Simiilar to Bordered and no-border put a normal window border is used.
 
-.bgcolor Changes background the color of the view from the normal grey. .bgcolor = r,g,b
+.bgcolor Changes background the color of the window.  .bgcolor = r,g,b
 
 .x The initial horizontal location of the Window from the left edge of the screen in pixels.
 
