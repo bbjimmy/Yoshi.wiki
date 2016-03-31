@@ -13,8 +13,12 @@ Any image supported by yab are supported by Yoshi. Images are placed in the hori
 
 This places the yoshi icon image in the center with a border drawn 4 pixels outside the image. In this case, the image and border takes up 72 X 72 pixels, but the label is placed above so that it takes up even more space on the screen:
 
-![yoshi icon.](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/image.png)
+![window with image](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/image.png)
 
 **A window showing the example above**
 
 Images or  labels wider/longer than the window will re-size the window. 
+
+![another window with image](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/image1.png)
+
+**A window showing a resized window**
