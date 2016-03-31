@@ -1,6 +1,6 @@
 # Images
 
-Any image supported by yab are supported by Yoshi. Images are placed in the horizontal center of the window, unless there is no width specified. In that case the image is placed on the left side of the window.
+Any image supported by yab are supported by Yoshi. Images are placed in the horizontal center of the window, unless there is no width specified. In that case the image is placed on the left side of the window. The image will be resized to the height and width specified.
 
 ###image
 
@@ -21,4 +21,4 @@ Images or  labels wider/longer than the window will re-size the window.
 
 ![another window with image](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/image1.png)
 
-**A window showing a resized window**
+**An example of a resized window**
