@@ -20,7 +20,7 @@ This will display text that wraps automaticly depending on the window size.
 
 .lines **manditory** This setting will make the display box approximately this many lines tall. If this is set to one, the window will be resized to accomidate the length of the .default text. This makes the text type usable for a label for any section. 
 
-,scrollbar Sets the scrollbar. The default is no scrollbar, 1 is a vertical scrollbar.
+.scrollbar Sets the scrollbar. The default is no scrollbar, 1 is a vertical scrollbar.
 
 .bg Can chgange the background color of the text display to white. The default is the window background color.
 
