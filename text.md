@@ -1,0 +1,36 @@
+#Text Display
+
+The text type is used to display text on the window. text can be displayed in one or more than one line.
+
+###text
+
+	txt.type = text
+	txt.default = Paragraph one, demo text[return][return]Paragraph two.[return][return]Paragraph three.
+	txt.lines = 3
+	txt.scrollbar = 1
+	txt.bg = white
+	txt.align = center
+	txt.tooltip = infiormation about the text.
+
+![text widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/text.png)
+
+This will display text that wraps automaticly depending on the window size.
+
+.default is the text to display.  The **[return][return]** will add two new lines, "\n" in the displayed text ( a paragraph break.) 
+
+.lines **manditory** This setting will make the display box approximately this many lines tall. if this is set to one, the Window will be resized to accomidate the length of the .default text. This makes the text type usable for a label for any section. 
+
+,scrollbar Sets the scrollbar. The default is no scrollbar, 1 is a vertical scrollbar.
+
+.bg Can chgange the background color of the text display to white. The default is the window background color.
+
+.align aligns the text. default is left, alighn can be changed to center or right. 
+
+.tooltip will add a tiiltip cor the text. 
+
+
+	txt.type = text
+	txt.default = This is a long lable that will resize the window to acconmidate the text.
+	txt.lines = 1
+
+![text widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/text1.png)
