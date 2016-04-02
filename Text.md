@@ -14,6 +14,8 @@ The text type is used to display text on the window. text can be displayed in on
 
 ![text widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/text.png)
 
+**A window showing the example above**
+
 This will display text that wraps automaticly depending on the window size.
 
 .default is the text to display.  The **[return][return]** will add two new lines, "\n" in the displayed text ( a paragraph break.) 
@@ -30,7 +32,9 @@ This will display text that wraps automaticly depending on the window size.
 
 
 	txt.type = text
-	txt.default = This is a long lable that will resize the window to accommodate the text.
+	txt.default = This is a long label that will resize the window to accommodate the text.
 	txt.lines = 1
 
 ![text widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/text1.png)
+
+**A window showing a long label**
