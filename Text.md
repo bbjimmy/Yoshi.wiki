@@ -30,7 +30,7 @@ This will display text that wraps automaticly depending on the window size.
 
 
 	txt.type = text
-	txt.default = This is a long lable that will resize the window to acconmidate the text.
+	txt.default = This is a long lable that will resize the window to accommodate the text.
 	txt.lines = 1
 
 ![text widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/text1.png)
