@@ -28,7 +28,7 @@ This will display text that wraps automaticly depending on the window size.
 
 .align aligns the text. default is left, alighn can be changed to center or right. 
 
-.tooltip will add a tiiltip cor the text. 
+.tooltip will add a tiiltip for the text. 
 
 
 	txt.type = text
