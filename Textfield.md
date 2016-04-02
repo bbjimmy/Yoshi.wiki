@@ -35,5 +35,8 @@ The textfield type is used to prompt for and enter text.
 
 .mandatory Sets the manditory flag. The text field must have some entry for the default button to be active.
 
- 
+ ![textfield widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/textfield2.png)
+
+**A single line manditory text entry field aligned to the right**
+
 
