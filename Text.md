@@ -26,7 +26,7 @@ This will display text that wraps automaticly depending on the window size.
 
 .bg Can change the background color of the text display to white. The default is the window background color.
 
-.align aligns the text. default is left, alighn can be changed to center or right. 
+.align aligns the text. default is left, align can be changed to center or right. 
 
 .tooltip Will add a tooltip for the text. 
 
