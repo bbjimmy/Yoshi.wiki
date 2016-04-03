@@ -19,7 +19,7 @@ The textfield type is used to prompt for and enter text.
 
 .label The prompt for the user that identfies what information is being requested.
 
-.default Default is used to pre loade text into the textfield. 
+.default Default is used to pre load text into the textfield. 
 
 .width This setting will change the number characters the textfield can return. The default length is 35
 
