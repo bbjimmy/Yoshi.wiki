@@ -24,7 +24,7 @@ This will display text that wraps automaticly depending on the window size.
 
 .scrollbar Sets the scrollbar. The default is no scrollbar, 1 is a vertical scrollbar.
 
-.bg Can chgange the background color of the text display to white. The default is the window background color.
+.bg Can change the background color of the text display to white. The default is the window background color.
 
 .align aligns the text. default is left, alighn can be changed to center or right. 
 
