@@ -22,6 +22,6 @@ The date type is used to display and select a date.
 
 .default A default date to start with, must use curent the format. If this is not supplied, the curent date is used.
 
-.format Change the format of the date. A format is be either "DDMMYYYY" for day, month, year or "MMDDYYYY" for month, day, year. A divider can be added which can be either ".", "/" or "-". The default format looks like this: DDMMYYYY.
+.format Change the format of the date. A format can be either "DDMMYYYY" for day, month, year or "MMDDYYYY" for month, day, year. A divider can be added which can be either ".", "/" or "-". The default format looks like this: DDMMYYYY.
 
 
