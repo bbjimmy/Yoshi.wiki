@@ -31,7 +31,7 @@ The textfield type is used to prompt for and enter text.
 
 **A text entry field  on one line**
 
-.align aligns the widget. default is center, alighn can be changed to left or right. .align only has an efect if .single = true.
+.align aligns the widget. default is center, align can be changed to left or right. .align only has an efect if .single = true.
 
 .mandatory Sets the manditory flag. The text field must have some entry for the default button to be active.
 
