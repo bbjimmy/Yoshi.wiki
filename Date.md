@@ -12,7 +12,7 @@ The date type is used to display and select a date.
 
 ![date widget expanded](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/date.png)
 
-[date widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/date1.png)
+![date widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/date1.png)
 
 **A window showing the example above**
 
