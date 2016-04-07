@@ -10,7 +10,7 @@ The date type is used to display and select a date.
 	selectdate.default = 07/17/1970
 	selectdate.format = MMDDYYYY-
 
-![date widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/date.png)
+![date widget expanded](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/date.png)
 
 [date widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/date1.png)
 
