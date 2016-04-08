@@ -12,6 +12,7 @@ The textfield type is used to prompt for and enter text.
 	#tx.single = true
 	#tx.align = left
 	#tx.mandatory = true
+	#tx.ispassword = true
 
 ![textfield widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/textfield.png)
 
@@ -38,5 +39,12 @@ The textfield type is used to prompt for and enter text.
  ![textfield widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/textfield2.png)
 
 **A single line manditory text entry field aligned to the right**
+
+.ispassword Sets the textfield to act as a password entry field. It hides whatever is typed into the field and one cannot copy or drag text from the  textfield. 
+
+ ![textfield widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/textfield3.png)
+
+**A password text entry field**
+
 
 
