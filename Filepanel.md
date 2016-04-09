@@ -1,6 +1,6 @@
 #File selection
 
-The filepanel type is used to select a file or directory. One may type the path into the textfield, drop a file onto tyhe textfield, or press the select button to open a standard filepanel.
+The filepanel type is used to select a file or directory. One may type the path into the textfield, drop a file onto the textfield, or press the select button to open a standard filepanel.
 
 ###filepanel
 
