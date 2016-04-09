@@ -25,5 +25,5 @@ The filepanel type is used to select a file or directory. One may type the path 
 
 .mode Change the mode of the filepanel. The mode can be "Load-File", "Load-Directory", "Load-File-and-Directory" or "Save-File". The Save-File mode will allow the user to type a nema into the filepanel save wuindow. If an existing file is selected, a popup window will ask whether the file should really be overwritten.
 
-.width Specifies how wide in pixels the filepanel widget ( textfield and button ) will be. A large num,ber will allow more of the path to show in the textfieldand  will make the window wider. 
+.width Specifies how wide in pixels the filepanel widget ( textfield and button ) will be. A larger number will allow more of the path to show in the textfield and  will make the window wider. 
 
