@@ -13,7 +13,7 @@ The Popup type is used for a radio selection group. Only one of the options can 
 	popup.default = option1
 	popup.tooltip = Please make your selection.
 
-![textfield widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/popup.png) ![textfield widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/popup1.png)
+![popup widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/popup.png) ![popup widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/popup1.png)
 
 **A popup entry group**
 
