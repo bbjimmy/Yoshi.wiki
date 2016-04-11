@@ -28,7 +28,7 @@ popup will return "name=option#" , where # indicates a number 1 to 10. In this c
 The option is set to the label displayed for this selection.
 
 
-.tooltip Set a tooltip for the radiobutton group.
+.tooltip Set a tooltip for the popup group.
 
 
 
