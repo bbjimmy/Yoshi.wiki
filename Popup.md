@@ -2,7 +2,7 @@
 
 The Popup type is used for a radio selection group. Only one of the options can be selected. This is similar to the radiobutton, but takes less screenspace, and can have more options to select from.
 
-###radiobutton
+###popup
 
 	popup.type = popup
 	popup.label = How would you like your coffee?
