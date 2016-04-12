@@ -23,7 +23,7 @@ The multiselect type is used for a multiple selection group. Any or all of the o
 
 multiselect will return "name=option#" , where # indicates a number 1 to 10. If the user has not pressed the button, it returns "name=" In this case "coffee=".  If more than one option is selected, it will return all of the selected options separated by the pipe "|" character. The return string looks like this if three ioptions are selected:
 
-"name=option#|option#|option#"
+name=option#|option#|option#
 
 or in this case:
 
@@ -38,7 +38,7 @@ coffee=option1|option3|option4
 
 .option1 through .option10 The multiselect button options. Start with option 1 and add options until the group is complete. This element will allow up to  ten options.
 
-.tooltip Set a tooltip for the popup group.
+.tooltip Set a tooltip for the multiselect group.
 
 
 
