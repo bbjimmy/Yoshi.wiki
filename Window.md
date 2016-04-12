@@ -29,7 +29,7 @@ Note that there is a space on either side of the  "=" character.
 
 .x The initial horizontal location of the Window from the left edge of the screen in pixels.
 
-.y The initial virticle location of the Window from the top edge of the screen in pixels.
+.y The initial vertical location of the Window from the top edge of the screen in pixels.
 
 
 
