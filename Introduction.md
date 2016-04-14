@@ -1,6 +1,6 @@
 # What is Yoshi?
 
-Yoshi is used to allow a script to query the user for information. Yoshi displays information to the user and receives then input, then passes the information back to the script. Yoshi doesn't change your script into an interactive gui application. Each query window is closed when the information is returned and the script must open a new window to continue to interact with the user.
+Yoshi is used to allow a script to query the user for information. Yoshi displays information to the user and receives the input, then passes the information back to the script. Yoshi doesn't change your script into an interactive gui application. Each query window is closed when the information is returned and the script must open a new window to continue to interact with the user.
 
 Yoshi uses a combination of command-line arguments and command files to build the query window.  The command-line arguments over-ride the command file and are used to change the label of an element, of change the default  setting. The window itself is defined in the command file. 
 
@@ -15,7 +15,7 @@ text command file:
 	tx.single = true
 
 This creates a rather generic text entry window.
-![yoshi Example.](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/textcommand.png)
+![yoshi Example.](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/textcommand.png)
 
 
 command-line 
@@ -24,7 +24,7 @@ command-line
 
 This gives the Window and textfield new labels and changes the textfield to a password entry	field.
 
-![yoshi Example.](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/textcommand1.png)
+![yoshi Example.](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/textcommand1.png)
 
 Yoshi will return:
 
