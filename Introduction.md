@@ -15,6 +15,7 @@ text command file:
 	tx.single = true
 
 This creates a rather generic text entry window.
+
 ![yoshi Example.](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/textcommand.png)
 
 
