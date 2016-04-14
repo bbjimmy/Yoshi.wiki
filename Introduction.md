@@ -41,7 +41,7 @@ if the cencel button is pressed yoshi returns:
 
 **Yoshi command file**
 
-Yoshi needs the complete path to the command file, or, one can place the command file in ~/settings/fatelk/yoshi/commands/ and not have to supply the path.
+Yoshi needs the complete path to the command file, or, one can place the command file in ~/config/settings/fatelk/yoshi/commands/ and not have to supply the path.
 
 Each element can be used multiple times in a command file but must have a unique name.
 
