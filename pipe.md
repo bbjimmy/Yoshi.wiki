@@ -16,6 +16,8 @@ or
 
 This element has no parameters and does not place any interactive or information on the screen. What it does is add a second view on the screen. All elements placed in the command file after this element are placed on the second view. With many elements in the file, this can create a verry tall window. the pipe element makes the window wider, but more compact. the double pipe, || ads a virticle line at the view boundry.
 
+Only use this type once in a file. Yoshi will not handle the second pipe type as a request for a third view, and your second view will me mangled. 
+
 
 example:
 
