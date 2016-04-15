@@ -63,9 +63,9 @@ The type command identifies the type of the element. This can be :
 * popup
 * radiobutton
 
-Each of these is explained in its owm page.
+Each of these is explained in its own page.
 
-The program reads the command file line by line and element by element.  All the parameters for one element must be grouped together and each command parameter must be on a separate line. Yoshi does its best to ignore lines that it cannot understand, but it is best to comment out programming comments with the hash "#" as the first character on the line.
+The program reads the command file line by line and element by element.  The type coimmand, identifying the element must come first and all the parameters for the element must be grouped together. Each command parameter must be on a separate line. Yoshi does its best to ignore lines that it cannot understand, but it is best to comment out programming comments with the hash "#" as the first character on the line.
 
 The elements are placed in the window from top to bottom, with the exception of the buttons that will always be on the bottom of the window.
 

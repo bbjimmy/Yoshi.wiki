@@ -35,7 +35,7 @@ the cancelbutton is always placed to the left of the default button.
 
 The button type adds a third button to the window. Only one extra button is added. The button is placed to the left of the default button ( or cancel button if one is shown. ) The button will return  button and status. IE "b=1" or "b=0" in this case. The button type does **not** check manditory fields for data, and will return all of the information entered.
 
-It is best to use short labels as the window will not resize to accommodate labels longer than the window width. Othere elements can resize the width, but not buttons.
+It is best to use short labels as the window will not resize to accommodate labels longer than the window width. Other elements can resize the width, but not buttons.
 
 ![A window with three buttons](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/buttons.png)
 
