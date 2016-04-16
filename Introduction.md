@@ -62,6 +62,8 @@ The type command identifies the type of the element. This can be :
 * multiselect
 * popup
 * radiobutton
+* spincontrol
+* texturl
 
 Each of these is explained in its own page.
 
