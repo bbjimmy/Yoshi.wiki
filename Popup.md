@@ -33,4 +33,4 @@ The option is set to the label displayed for this selection.
 .tooltip Set a tooltip for the popup group.
 
 
-[Back](https://github.com/bbjimmy/Yoshi/wiki/Multiselect)		Next](https://github.com/bbjimmy/Yoshi/wiki/Radiobutton)
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Multiselect)		[Next](https://github.com/bbjimmy/Yoshi/wiki/Radiobutton)

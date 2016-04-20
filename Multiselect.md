@@ -41,4 +41,4 @@ coffee=option1|option3|option4
 .tooltip Set a tooltip for the multiselect group.
 
 
-[Back](https://github.com/bbjimmy/Yoshi/wiki/Images)		Next](https://github.com/bbjimmy/Yoshi/wiki/Popup) 	
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Images)		[Next](https://github.com/bbjimmy/Yoshi/wiki/Popup) 	

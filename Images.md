@@ -23,4 +23,4 @@ Images or  labels wider/longer than the window will re-size the window.
 
 **An example of a resized window**
 
-[Back](https://github.com/bbjimmy/Yoshi/wiki/Filepanel)		Next](https://github.com/bbjimmy/Yoshi/wiki/Multiselect) 	
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Filepanel)		[Next](https://github.com/bbjimmy/Yoshi/wiki/Multiselect) 	

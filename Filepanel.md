@@ -28,4 +28,4 @@ The filepanel type is used to select a file or directory. One may type the path 
 .width Specifies how wide in pixels the filepanel widget ( textfield and button ) will be. A larger number will allow more of the path to show in the textfield and will resize the window. 
 
 
-[Back](https://github.com/bbjimmy/Yoshi/wiki/Date)		Next](https://github.com/bbjimmy/Yoshi/wiki/Images) 	
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Date)		[Next](https://github.com/bbjimmy/Yoshi/wiki/Images) 	

@@ -31,4 +31,4 @@ the "https://" does not work with the current released version of yab, 1.7.5.2. 
 .align aligns the text. default is center, align can be changed to left or right. 
 
 
-[Back](https://github.com/bbjimmy/Yoshi/wiki/Spincontrol) 		Next](https://github.com/bbjimmy/Yoshi/wiki/Pipe)
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Spincontrol) 		[Next](https://github.com/bbjimmy/Yoshi/wiki/Pipe)
