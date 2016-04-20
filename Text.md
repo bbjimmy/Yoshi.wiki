@@ -38,3 +38,5 @@ This will display text that wraps automaticly depending on the window size.
 ![text widget](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/images/text1.png)
 
 **A window showing a long label**
+
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Textfield)	  [Next](https://github.com/bbjimmy/Yoshi/wiki/Date)

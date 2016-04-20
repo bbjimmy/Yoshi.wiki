@@ -46,5 +46,7 @@ The textfield type is used to prompt for and enter text.
 
 **A password text entry field**
 
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Buttons)	 [Next](https://github.com/bbjimmy/Yoshi/wiki/Text)
+
 
 

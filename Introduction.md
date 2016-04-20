@@ -62,6 +62,7 @@ The type command identifies the type of the element. This can be :
 * multiselect
 * popup
 * radiobutton
+* checkbox
 * spincontrol
 * texturl
 
@@ -83,7 +84,7 @@ This will add a second view to the right of the initial view and all of the elem
 
 
  
-
+[Next](https://github.com/bbjimmy/Yoshi/wiki/Window)
 
 
 

@@ -33,6 +33,8 @@ Note that there is a space on either side of the  "=" character.
 
 
 
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Introduction)	[Next](https://github.com/bbjimmy/Yoshi/wiki/Buttons)
+
 
 
 

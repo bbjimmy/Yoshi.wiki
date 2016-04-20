@@ -41,3 +41,5 @@ It is best to use short labels as the window will not resize to accommodate labe
 
 **A window showing the examples above**
 
+
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Window)	 [Next](https://github.com/bbjimmy/Yoshi/wiki/Textfield)

@@ -35,4 +35,4 @@ Checkboxes are usually presented in a group for related ON/OFF selections.
 
 
 
-
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Radiobutton)		Next](https://github.com/bbjimmy/Yoshi/wiki/Spincontrol)	

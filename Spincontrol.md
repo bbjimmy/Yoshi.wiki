@@ -32,3 +32,6 @@ This widget is used for selecting a number from a range of numbers.
 .align aligns the spincontrol. default is center, align can be changed to left or right. 
 
 .tooltip the tooltip text for the spincontrol.
+
+
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Checkbox)		Next](https://github.com/bbjimmy/Yoshi/wiki/Texturll)
