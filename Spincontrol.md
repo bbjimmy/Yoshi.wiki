@@ -34,4 +34,4 @@ This widget is used for selecting a number from a range of numbers.
 .tooltip the tooltip text for the spincontrol.
 
 
-[Back](https://github.com/bbjimmy/Yoshi/wiki/Checkbox)		[Next](https://github.com/bbjimmy/Yoshi/wiki/Texturll)
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Checkbox)		[Next](https://github.com/bbjimmy/Yoshi/wiki/Texturl)
