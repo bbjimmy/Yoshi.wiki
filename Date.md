@@ -24,4 +24,4 @@ The date type is used to display and select a date.
 
 .format Change the format of the date. A format can be either "DDMMYYYY" for day, month, year or "MMDDYYYY" for month, day, year. A divider can be added which can be either ".", "/" or "-". The default format looks like this: DDMMYYYY.
 
-[Back](https://github.com/bbjimmy/Yoshi/wiki/Text)	 Next](https://github.com/bbjimmy/Yoshi/wiki/Filepanel)
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Text)	 [Next](https://github.com/bbjimmy/Yoshi/wiki/Filepanel)
