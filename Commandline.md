@@ -6,7 +6,7 @@
 Yoshi is a command line application. it reads arguments passed from the command line. The first argument is the command file. It is best, but not manditory,  to place command files in:
 **/boot/home/config/settings/fatelk/yoshi/commands**
 
-Yoshi first searches the current folder for the command file. If it is not found, it looks in  /boot/home/config/settings/fatelk/yoshi/commands for the file. Your script must either change do the directory that contaions the command file, or specify the complete or relative path to the file if the command file is not in the default command file directory.
+Yoshi first searches the current folder for the command file. If it is not found, it looks in  /boot/home/config/settings/fatelk/yoshi/commands for the file. Your script must either change do the directory that contains the command file, or specify the complete or relative path to the file if the command file is not in the default command file directory.
 
 examples:
 
