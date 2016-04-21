@@ -28,72 +28,65 @@ This specifies a relative path to the file.
 Most often, yoshi is called without command line over-rides. The command line cannot do anything that cannot be done in a command file. For more flexibility , several element types have commands that can be over-ridden from the command line. Not all elements have command-line overrides, and not all commands for an element can be overridden on the command line. Below is a list of the acvailable command-line over-ride options.
 
 * Window:
+
  *.title = newtitle
 
 * textfield:
+
  .label = newlabel
+
  .default = newdefault
+
  .manditory = true / false
+
  .ispassword = true / false
 
 * text
+
  .default = new text to display
+
  .txtfile = path to a textfile with new text to display
 
 * date
+
  .label = new label to display
+
  .default = new default date
 
 * filepanel
+
  .label = new label to display
+
  .default = new default path
+
  .mode = new filepanel mode
 
 * multiselect
+
  .label = new label to display
+
  .default = option# to set / reset
 
 * popup
+
  .label = new label to display
+
  .default = option# to set as the default selection
 
 * radiobutton
+
  .label = new label to display
+
  .default = option# to set as the default selection
 
 *checkbox
+
  .default = 1 / 0 to set/ unset the checkbox
 
 * spincontrol
+
  .label = new label to display
+
  .default = new default number
 
 [Back](https://github.com/bbjimmy/Yoshi/wiki/Popup) 	
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-[Back](https://github.com/bbjimmy/Yoshi/wiki/Texturl) 	
-
-
-
-
-
-
-
- 
-
