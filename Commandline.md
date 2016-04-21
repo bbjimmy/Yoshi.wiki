@@ -31,7 +31,7 @@ Example command-line with over-rides:
 
 	yoshi text "*.title = Enter your password" "tx.label = Password:" "tx.ispassword = true"
 
-For more flexibility , several element types have commands that can be over-ridden from the command line. Not all elements have command-line overrides, and not all commands for an element can be overridden on the command line. Below is a list of the acvailable command-line over-ride options.
+For more flexibility , several element types have commands that can be over-ridden from the command line. Not all elements have command-line overrides, and not all commands for an element can be overridden on the command line. Below is a list of the available command-line over-ride options.
 
 * Window:
 
