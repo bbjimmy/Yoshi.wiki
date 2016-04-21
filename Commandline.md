@@ -25,7 +25,12 @@ This specifies a relative path to the file.
 
 ### Over-ride arguments
 
-Most often, yoshi is called without command line over-rides. The command line cannot do anything that cannot be done in a command file. For more flexibility , several element types have commands that can be over-ridden from the command line. Not all elements have command-line overrides, and not all commands for an element can be overridden on the command line. Below is a list of the acvailable command-line over-ride options.
+Most often, yoshi is called without command line over-rides. The command line cannot do anything that cannot be done in a command file.
+Example command-line with over-rides:
+
+	yoshi text "*.title = Enter your password" "tx.label = Password:" "tx.ispassword = true"
+
+For more flexibility , several element types have commands that can be over-ridden from the command line. Not all elements have command-line overrides, and not all commands for an element can be overridden on the command line. Below is a list of the acvailable command-line over-ride options.
 
 * Window:
 
