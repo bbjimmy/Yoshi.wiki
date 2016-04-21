@@ -85,7 +85,7 @@ For more flexibility , several element types have commands that can be over-ridd
 
  .default = option# to set as the default selection
 
-*checkbox
+* checkbox
 
  .default = 1 / 0 to set/ unset the checkbox
 
