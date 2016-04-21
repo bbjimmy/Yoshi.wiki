@@ -70,7 +70,7 @@ example:
 **Single and double pipe windows**
 
 
-[Back](https://github.com/bbjimmy/Yoshi/wiki/Texturl) 	
+[Back](https://github.com/bbjimmy/Yoshi/wiki/Texturl) 	[Next](https://github.com/bbjimmy/Yoshi/wiki/Commandline)
 
 
 

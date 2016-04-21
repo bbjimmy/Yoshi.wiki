@@ -5,7 +5,8 @@ The text type is used to display text on the window. text can be displayed in on
 ###text
 
 	txt.type = text
-	txt.default = Paragraph one, demo text[return][return]Paragraph two.[return][return]Paragraph three.
+	txt.default = Paragraph one, demo text[enter][enter]Paragraph two.[return][return]Paragraph three.
+	#txt.txtfile = /boot/home/info.txt
 	txt.lines = 3
 	txt.scrollbar = 1
 	txt.bg = white
@@ -18,7 +19,9 @@ The text type is used to display text on the window. text can be displayed in on
 
 This will display text that wraps automaticly depending on the window size.
 
-.default is the text to display.  The **[return][return]** will add two new lines, "\n" in the displayed text ( a paragraph break.) 
+.default is the text to display.  The **[return][return]** or **[enter][enter]** will add two new lines, "\n" in the displayed text ( a paragraph break.)
+
+.txtfile specify the path to a textfile to use for the text to display. With this method there is no need to use [enter] or [return] for new lines, the file is read line by line and new lines are added as needed. 
 
 .lines **manditory** This setting will make the display box approximately this many lines tall. If this is set to one, the window will be resized to accomidate the length of the .default text. This makes the text type usable for a label for any section. 
 
