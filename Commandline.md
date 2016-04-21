@@ -26,6 +26,7 @@ This specifies a relative path to the file.
 ### Over-ride arguments
 
 Most often, yoshi is called without command line over-rides. The command line cannot do anything that cannot be done in a command file.
+
 Example command-line with over-rides:
 
 	yoshi text "*.title = Enter your password" "tx.label = Password:" "tx.ispassword = true"
