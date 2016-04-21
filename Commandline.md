@@ -4,7 +4,7 @@
 
 
 Yoshi is a command line application. it reads arguments passed from the command line. The first argument is the command file. It is best, but not manditory,  to place command files in:
-* /boot/home/config/settings/fatelk/yoshi/commands*
+**/boot/home/config/settings/fatelk/yoshi/commands**
 
 Yoshi first searches the current folder for the command file. If it is not found, it looks in  /boot/home/config/settings/fatelk/yoshi/commands for the file. Your script must either change do the directory that contaions the command file, or specify the complete or relative path to the file if the command file is not in the default command file directory.
 
@@ -27,44 +27,44 @@ This specifies a relative path to the file.
 
 Most often, yoshi is called without command line over-rides. The command line cannot do anything that cannot be done in a command file. For more flexibility , several element types have commands that can be over-ridden from the command line. Not all elements have command-line overrides, and not all commands for an element can be overridden on the command line. Below is a list of the acvailable command-line over-ride options.
 
-*Window:
+* Window:
  *.title = newtitle
 
-*textfield:
+* textfield:
  .label = newlabel
  .default = newdefault
  .manditory = true / false
  .ispassword = true / false
 
-*text
+* text
  .default = new text to display
  .txtfile = path to a textfile with new text to display
 
-*date
+* date
  .label = new label to display
  .default = new default date
 
-*filepanel
+* filepanel
  .label = new label to display
  .default = new default path
  .mode = new filepanel mode
 
-*multiselect
+* multiselect
  .label = new label to display
  .default = option# to set / reset
 
-*popup
+* popup
  .label = new label to display
  .default = option# to set as the default selection
 
-*radiobutton
+* radiobutton
  .label = new label to display
  .default = option# to set as the default selection
 
 *checkbox
  .default = 1 / 0 to set/ unset the checkbox
 
-*spincontrol
+* spincontrol
  .label = new label to display
  .default = new default number
 
