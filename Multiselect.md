@@ -34,7 +34,7 @@ coffee=option1|option3|option4
 
 .title sets the button label. unlike a popup, this is not changes with each selection. If no .title tag is specified, the button title is set to "Select ▾".
 
-.width  set the minimum width for the button. The default is 20 pixels. This will grow it the title is longer than the specified width.
+.width  set the minimum width for the button. The default is 20 pixels. This will grow if the title is longer than the specified width.
 
 .default Sets the default selected option for the group. If there is no .default, none of the options are selected. There may be more than one .default tag to set more than one option selected.
 
