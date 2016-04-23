@@ -7,7 +7,7 @@ The multiselect type is used for a multiple selection group. Any or all of the o
 	coffee.type = multiselect
 	coffee.label = Would you like coffee?
 	coffee.title = Chose your Coffee
-	coffee.width = 10
+	coffee.width = 40
 	coffee.option1 = add espresso shot
 	coffee.option2 = With milk
 	coffee.option3 = With sugar
@@ -33,6 +33,8 @@ coffee=option1|option3|option4
 .label The prompt for the user that identfies what information is being requested. If the label is longer than the width of the window, the window will be resized.
 
 .title sets the button label. unlike a popup, this is not changes with each selection. If no .title tag is specified, the button title is set to "Select ▾".
+
+.width  set the minimum width for the button. The default is 20 pixels. This will grow it the title is longer than the specified width.
 
 .default Sets the default selected option for the group. If there is no .default, none of the options are selected. There may be more than one .default tag to set more than one option selected.
 
