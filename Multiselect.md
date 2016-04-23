@@ -21,7 +21,7 @@ The multiselect type is used for a multiple selection group. Any or all of the o
 
 **A multiselect entry group**
 
-multiselect will return "name=option#" , where # indicates a number 1 to 10. If the user has not pressed the button, it returns "name=" In this case "coffee=".  If more than one option is selected, it will return all of the selected options separated by the pipe "|" character. The return string looks like this if three ioptions are selected:
+multiselect will return "name=option#" , where # indicates a number 1 to 10. If the user has not pressed the button, it returns "name=" In this case "coffee=".  If more than one option is selected, it will return all of the selected options separated by the pipe "|" character. The return string looks like this if three options are selected:
 
 name=option#|option#|option#
 
