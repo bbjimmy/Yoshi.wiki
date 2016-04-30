@@ -9,4 +9,5 @@ This is an _ALPHA_ version and the documentation is not well established yet. Th
 if one is familiar with [pashua](http://www.bluem.net/en/mac/pashua/) for the mac, one can see the inspiration for yoshi. Yoshi and pashua share some elements, however, yoshi is less complete, but still quite usable:
 
 ![yoshi at work.](https://raw.githubusercontent.com/bbjimmy/Yoshi/master/screenshot18.png)
+[NEXT](https://github.com/bbjimmy/Yoshi/wiki/Introduction)
 
