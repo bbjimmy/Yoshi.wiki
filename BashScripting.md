@@ -7,7 +7,7 @@ Yoshi is intended to be a GUI add-on for your scripts.
 Yoshi should be in the path, so there is no need to specify the path to the program. If your command file is in **~/config/settings/fatelk/yoshi/commands** then there is no need to specify the path for the command file either.
 
 
-	yoshi myfommandfile>/tmp/yoshout
+	yoshi MyCommandfile>/tmp/yoshout
 
 This will envoke yoshi and send the output to the "/tmp/yoshout"  file.  
 
@@ -47,7 +47,7 @@ next one should delete the yoshout file:
 
 	rm /tmp/yoshout
 
-See the yoshitest.sh script in the Example directory.
+See the yoshitest.sh script in the Example directory for a complete example.
 
 [Back](https://github.com/bbjimmy/Yoshi/wiki/Commandline)
 
