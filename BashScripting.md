@@ -4,12 +4,12 @@ Yoshi is intended to be a GUI add-on for your scripts.
 
 ### Calling yoshi
 
-Yoshi should be in the path, so there is no need to specify the path to the program. If yuour command file is in ~/config/settings/fatelk/yoshi/commands then there is no need to specify the path for the command file either.
+Yoshi should be in the path, so there is no need to specify the path to the program. If your command file is in **~/config/settings/fatelk/yoshi/commands** then there is no need to specify the path for the command file either.
 
 
 	yoshi myfommandfile>/tmp/yoshout
 
-This will envoke yoshi and senmd the output to the "/tmp/yoshout"  file.  
+This will envoke yoshi and send the output to the "/tmp/yoshout"  file.  
 
 ### Reading the  yoshi output
 
