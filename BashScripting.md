@@ -34,7 +34,7 @@ And the user types "My Name" in the text field, yoshi will return:
 
 	tx=My Name
 
-tx$ will be created and set to "My Name"
+$tx will be created and set to "My Name"
 
 	echo $tx
 
