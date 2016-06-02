@@ -95,4 +95,4 @@ For more flexibility , several element types have commands that can be over-ridd
 
  .default = new default number
 
-[Back](https://github.com/bbjimmy/Yoshi/wiki/Popup) [Next](https://github.com/bbjimmy/Yoshi/wiki/BashScripting)	
+[Back](https://github.com/bbjimmy/Yoshi/wiki/pipe-rule) [Next](https://github.com/bbjimmy/Yoshi/wiki/BashScripting)	
