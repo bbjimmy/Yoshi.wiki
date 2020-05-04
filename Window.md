@@ -23,7 +23,7 @@ Note that there is a space on either side of the  "=" character.
 * no-border - Shows the view without any border or tab. This adds a cancel button to the view.
 * Bordered - Simiilar to no-border, but a thin dark border line is added.
 * Floating - Simiilar to Titled, but the tab is smaller and the close button has less emphasis
-* Modal - Simiilar to Bordered and no-border put a normal window border is used.
+* Modal - Simiilar to Bordered and no-border but a normal window border is used.
 
 .bgcolor Changes background the color of the window.  .bgcolor = r,g,b
 
