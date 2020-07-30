@@ -27,7 +27,7 @@ name=option#|option#|option#
 
 or in this case:
 
-coffee=option1|option3|option4 
+coffee=option2|option3|option4 
 
 
 .label The prompt for the user that identfies what information is being requested. If the label is longer than the width of the window, the window will be resized.
